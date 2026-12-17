@@ -1,6 +1,10 @@
 # Vogel Approximation Method (VAM) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/faridnec/vogels-approx-method/blob/farid-main/vogels_am.ipynb)
 
+Finds a low-cost first plan for a transportation problem: how much to ship from each factory to each store. It prints every step, so you can follow the method.
+
+Built by [Muhammad Najmuddin Farid](https://github.com/faridnec) and [Tea Shkurti](https://github.com/Tea01) in 2023.
+
 > View these instructions in [Turkish](./translation/tr/README.md)
 
 ![vogel_result](https://github.com/faridnec/vogels-approx-method/blob/main/img/output.png?raw=true)
@@ -37,13 +41,11 @@ vam-method/
 ```
 
 ## Installation
-This project using numpy library assuming you have got pip installed on your system. Install numpy on your repository
-```bash
-# Installing NumPy
-pip install numpy
+You need Python 3. From the project folder, run:
 
-# Installing Pandas
-pip install pandas
+```bash
+pip install numpy pandas ipython
+python main_script.py
 ```
 
 ## Output
